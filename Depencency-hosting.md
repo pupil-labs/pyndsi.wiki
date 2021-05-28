@@ -1,0 +1,1 @@
+This wiki hosts the libturbo-jpeg dependencies for the Windows CI wheel builds.
